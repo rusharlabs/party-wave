@@ -1,0 +1,32 @@
+{
+  "manifestVersion": 2,
+  "id": "party-wave",
+  "name": "Party Wave",
+  "version": "0.1.0",
+  "description": "Shows the House Party Protocol lane board of the focused workspace: its lanes with their heartbeat and the latest state of each item. Read-only.",
+  "author": { "name": "Rushar Labs" },
+  "repository": "https://github.com/rusharlabs/party-wave",
+  "license": "MIT",
+  "engines": {
+    "orca": ">=1.4.247"
+  },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "src/worker.ts",
+  "contributes": {
+    "panels": [
+      {
+        "id": "party-wave",
+        "title": "Party Wave",
+        "icon": "blocks",
+        "entry": "src/panel.tsx",
+        "ui": "components"
+      }
+    ]
+  },
+  "capabilities": [
+    {
+      "kind": "workspace:read"
+    }
+  ]
+}
