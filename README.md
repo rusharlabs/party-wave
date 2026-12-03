@@ -1,5 +1,10 @@
 # Party Wave for Orca
 
+> Party Wave is the Orca panel of **[House Party Protocol](https://github.com/rusharlabs/house-party-protocol)**,
+> the local-first harness for multi-agent coding with Claude Code and Codex CLI. The docs, the releases and the
+> lane-kit this panel reads live there. If Party Wave helps you, a star on the House Party Protocol repository is
+> what helps the project.
+
 In surfing, a party wave is one wave ridden by several surfers at once; here, several agents share one House Party Protocol wave.
 
 A sidebar panel for [Orca](https://github.com/stablyai/orca) that shows the
@@ -24,8 +29,10 @@ python lane-kit/scripts/lane_dashboard.py snapshot --project-dir <workspace fold
 
 Requires Orca 1.4.247 or newer and a project that uses HPP's lane-kit.
 
+[Open in Orca](https://orca.dev/plugins/rusharlabs.party-wave?catalog=community), or from a terminal:
+
 ```bash
-orca plugin install rusharlabs/party-wave --json
+orca plugin install rusharlabs.party-wave --catalog community --json
 ```
 
 Orca shows what the plugin would be granted (a worker process and `workspace:read`) and asks for your
