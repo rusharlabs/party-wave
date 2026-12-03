@@ -2,10 +2,13 @@
   "manifestVersion": 2,
   "id": "party-wave",
   "name": "Party Wave",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Shows the House Party Protocol lane board of the focused workspace: its lanes with their heartbeat and the latest state of each item. Read-only.",
   "author": { "name": "Rushar Labs" },
   "repository": "https://github.com/rusharlabs/party-wave",
+  "homepage": "https://github.com/rusharlabs/house-party-protocol",
+  "icon": "images/icon.png",
+  "cover": { "path": "images/cover.png", "alt": "Party Wave: the House Party Protocol lane board, inside Orca. A wave with three riders." },
   "license": "MIT",
   "engines": {
     "orca": ">=1.4.247"
